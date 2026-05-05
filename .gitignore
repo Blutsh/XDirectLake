@@ -1,0 +1,31 @@
+# Runtime output — contains tenant/subscription/workspace names and per-customer audit trails
+logs/
+snapshots/
+
+# Local Claude Code state (settings, plans, transcripts, project instructions)
+.claude/
+CLAUDE.md
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS cruft
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# PowerShell artifacts
+*.ps1.bak
+*.log
+PSScriptAnalyzerSettings.psd1.bak
+
+# Local secrets / customer wrappers (tracked example only)
+customers.csv
+*.local.csv
+*.secret.*
+.env
+.env.*
+tier-policy.csv

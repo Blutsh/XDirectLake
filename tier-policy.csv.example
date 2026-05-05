@@ -1,0 +1,17 @@
+TableName,TotalRetentionDays
+DeviceEvents,90
+DeviceProcessEvents,90
+DeviceFileEvents,90
+DeviceImageLoadEvents,90
+DeviceLogonEvents,90
+DeviceNetworkEvents,90
+DeviceNetworkInfo,90
+DeviceRegistryEvents,90
+DeviceFileCertificateInfo,90
+DeviceInfo,90
+EmailEvents,90
+EmailAttachmentInfo,90
+EmailUrlInfo,90
+EmailPostDeliveryEvents,90
+UrlClickEvents,90
+CloudAppEvents,90

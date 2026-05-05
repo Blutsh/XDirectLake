@@ -1,0 +1,18 @@
+[
+  "DeviceEvents",
+  "DeviceProcessEvents",
+  "DeviceFileEvents",
+  "DeviceImageLoadEvents",
+  "DeviceLogonEvents",
+  "DeviceNetworkEvents",
+  "DeviceNetworkInfo",
+  "DeviceRegistryEvents",
+  "DeviceFileCertificateInfo",
+  "DeviceInfo",
+  "EmailEvents",
+  "EmailAttachmentInfo",
+  "EmailUrlInfo",
+  "EmailPostDeliveryEvents",
+  "UrlClickEvents",
+  "CloudAppEvents"
+]
