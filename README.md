@@ -2,7 +2,7 @@
 
 Configures Microsoft Defender XDR tables in a Sentinel workspace for **cost-optimized retention** via the data lake tier, reducing Analytics tier costs.
 
-**Cost impact:** ~$0.15/GB (ingestion + compressed storage) vs ~$2.76/GB Analytics tier. **~18x cheaper** for tables used only for retention and forensics, not active Sentinel detection rules.
+This scripts helps you setup the [direct to lake]( https://www.reddit.com/r/AzureSentinel/comments/1pbfwx7/apparently_we_can_now_ingest_xdr_logs_directly/) supported XDR tables without getting charged for analytics tier.
 
 ## How it works
 
